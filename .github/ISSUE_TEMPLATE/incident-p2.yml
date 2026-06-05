@@ -1,0 +1,48 @@
+name: P2 Incident
+description: Degraded production service or SLA risk
+title: "[P2] "
+labels: ["incident", "P2", "itil"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Incident description
+    validations:
+      required: true
+  - type: dropdown
+    id: service
+    attributes:
+      label: Affected service
+      options:
+        - Azure SQL
+        - Azure Data Factory
+        - Logic Apps
+        - Key Vault
+        - Monitoring
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Business impact
+    validations:
+      required: true
+  - type: input
+    id: runbook
+    attributes:
+      label: Runbook applied
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence collected
+      description: Alert payload, logs, screenshots, commands, and verification.
+  - type: textarea
+    id: resolution
+    attributes:
+      label: Resolution steps
+  - type: textarea
+    id: follow_up
+    attributes:
+      label: Follow-up actions

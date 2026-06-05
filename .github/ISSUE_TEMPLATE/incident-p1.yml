@@ -1,0 +1,56 @@
+name: P1 Incident
+description: Critical outage or business-impacting incident
+title: "[P1] "
+labels: ["incident", "P1", "itil"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Incident description
+      description: What happened and when was it detected?
+    validations:
+      required: true
+  - type: dropdown
+    id: service
+    attributes:
+      label: Affected service
+      options:
+        - Azure SQL
+        - Azure Data Factory
+        - Logic Apps
+        - Key Vault
+        - Monitoring
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Business impact
+      description: Who is affected and what process is blocked?
+    validations:
+      required: true
+  - type: input
+    id: runbook
+    attributes:
+      label: Runbook applied
+      placeholder: RB-002-adf-pipeline-restart.md
+    validations:
+      required: true
+  - type: textarea
+    id: diagnosis
+    attributes:
+      label: Initial diagnosis
+    validations:
+      required: true
+  - type: textarea
+    id: resolution
+    attributes:
+      label: Resolution steps
+  - type: textarea
+    id: root_cause
+    attributes:
+      label: Root cause
+  - type: textarea
+    id: actions
+    attributes:
+      label: Post-incident action items

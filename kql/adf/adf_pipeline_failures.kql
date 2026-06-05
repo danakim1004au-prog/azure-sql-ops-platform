@@ -1,0 +1,4 @@
+ADFPipelineRun
+| where Status == "Failed"
+| summarize FailedRuns = count() by bin(TimeGenerated, 5m), PipelineName
+| where FailedRuns > 0

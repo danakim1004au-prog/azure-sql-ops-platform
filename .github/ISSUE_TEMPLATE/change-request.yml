@@ -1,0 +1,56 @@
+name: Change Request
+description: ITIL change request for Azure SQL operations platform
+title: "[Change] "
+labels: ["change", "itil"]
+body:
+  - type: dropdown
+    id: change_type
+    attributes:
+      label: Change type
+      options:
+        - Standard
+        - Normal
+        - Emergency
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Business reason
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk assessment
+      options:
+        - Low
+        - Medium
+        - High
+    validations:
+      required: true
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Implementation plan
+    validations:
+      required: true
+  - type: textarea
+    id: rollback
+    attributes:
+      label: Rollback plan
+    validations:
+      required: true
+  - type: textarea
+    id: testing
+    attributes:
+      label: Testing evidence
+    validations:
+      required: true
+  - type: input
+    id: window
+    attributes:
+      label: Change window
+      placeholder: "2026-06-06 02:00-05:00 local"
+    validations:
+      required: true
